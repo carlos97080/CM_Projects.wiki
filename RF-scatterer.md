@@ -3,6 +3,8 @@ RF (2.3 GHz) Scatterer
 
 I worked on this project for my Instrumentation and Sensing class. Goal was to create a cheap and simple RF scatterer. I designed the scatterer using a 555 timer as the modulator. The scatterer has a monopole antenna to receive and re-transmit the amplitude modulated signal. 
 
+Block Diagram 
+![alt text](https://github.com/carlos97080/CM_Projects/blob/master/scatter/block_diagram.png)
 Scatterer Schematic
 ![alt text](https://github.com/carlos97080/CM_Projects/blob/master/scatter/schem.png)
 Scatterer Layout
